@@ -2,7 +2,7 @@
 
 Bitácora diaria de aprendizaje. Notas cortas en español: qué aprendí, snippet y tip.
 
-Última actualización: 2026-12-16 01:43 (Bogotá)
+Última actualización: 2026-12-16 16:50 (Bogotá)
 
 | Fecha | Archivo |
 |---|---|
