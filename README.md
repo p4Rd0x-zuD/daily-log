@@ -2,10 +2,11 @@
 
 Bitácora diaria de aprendizaje. Notas cortas en español: qué aprendí, snippet y tip.
 
-Última actualización: 2026-12-24 14:35 (Bogotá)
+Última actualización: 2026-12-25 14:23 (Bogotá)
 
 | Fecha | Archivo |
 |---|---|
+| 2026-12-25 | [daily-log/2026-12-25.md](daily-log/2026-12-25.md) |
 | 2026-12-24 | [daily-log/2026-12-24.md](daily-log/2026-12-24.md) |
 | 2026-12-23 | [daily-log/2026-12-23.md](daily-log/2026-12-23.md) |
 | 2026-12-22 | [daily-log/2026-12-22.md](daily-log/2026-12-22.md) |
@@ -19,7 +20,6 @@ Bitácora diaria de aprendizaje. Notas cortas en español: qué aprendí, snippe
 | 2026-12-13 | [daily-log/2026-12-13.md](daily-log/2026-12-13.md) |
 | 2026-12-12 | [daily-log/2026-12-12.md](daily-log/2026-12-12.md) |
 | 2026-12-11 | [daily-log/2026-12-11.md](daily-log/2026-12-11.md) |
-| 2026-12-09 | [daily-log/2026-12-09.md](daily-log/2026-12-09.md) |
 
 ## Cómo funciona
 
