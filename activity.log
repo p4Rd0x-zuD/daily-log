@@ -272,3 +272,4 @@
 2026-12-26 13:14 | Backend: Variables de entorno (slot 1)
 2026-12-26 13:14 | Linux: Permisos y chmod (slot 2)
 2026-12-26 13:15 | SQL: GROUP BY + HAVING (slot 3)
+2026-12-26 13:15 | Seguridad: No subir secretos (slot 4)
